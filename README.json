@@ -508,7 +508,7 @@
                 "open_issues": 33,
                 "owner": "babel",
                 "repo": "gulp-babel",
-                "stars": 1304,
+                "stars": 1305,
                 "topics": [
                   "babel",
                   "gulp-plugin"
@@ -1431,7 +1431,7 @@
                 "open_issues": 13,
                 "owner": "jscs-dev",
                 "repo": "gulp-jscs",
-                "stars": 310,
+                "stars": 311,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:57.113Z"
@@ -3151,7 +3151,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:25:55.281Z",
+    "last_updated": "2026-11-29T21:28:44.179Z",
     "original_repository_info": {
       "archived": false,
       "description": ":tropical_drink: A curated list of awesome gulp resources, plugins, and boilerplates for a better development workflow automation - http://alferov.github.io/awesome-gulp",
